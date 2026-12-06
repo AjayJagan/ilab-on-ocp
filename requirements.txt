@@ -430,8 +430,9 @@ idna==3.10 \
     #   httpx
     #   requests
     #   yarl
-kfp==2.13.0 \
-    --hash=sha256:bd3e820452157472614217849f7a1cfd9c5d0d3cc7473ace80b6494ca06e8886
+kfp==2.18.3 \
+    --hash=sha256:956c8b0165e8d23093702e216cadb294a7cdafed4454bcd68e88a6fb6840ae80 \
+    --hash=sha256:a65041abe7df074ebfa6f4b510a6d9641bd943d5838bd92ddfca206362d16f6b
     # via
     #   ilab-on-ocp (pyproject.toml)
     #   kfp-kubernetes
